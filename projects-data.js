@@ -10,7 +10,7 @@
  * {
  *   id: "new-site-id",
  *   title: "새 서비스 이름",
- *   category: "web",               // 'web' | 'os' | 'finance' | 'automation' | 'commerce'
+ *   category: "web",               // 'a2a' | 'web' | 'os' | 'finance' | 'automation' | 'commerce'
  *   url: "https://newsite.co.kr",  // 공개 사이트 주소 (비공개/내부 시스템이면 null)
  *   summary: "목록에 표시되는 한 줄 핵심 요약",
  *   description: "자세히 보기 클릭 시 펼쳐지는 상세 설명",
@@ -29,6 +29,7 @@ window.DANARI_PORTFOLIO_DATA = {
 
   categories: [
     { id: "all", label: "전체" },
+    { id: "a2a", label: "A2A & MCP" },
     { id: "web", label: "Web Platforms" },
     { id: "os", label: "AI Business OS" },
     { id: "finance", label: "Quant & Web3" },
@@ -37,6 +38,42 @@ window.DANARI_PORTFOLIO_DATA = {
   ],
 
   projects: [
+    {
+      id: "danari-lounge",
+      title: "로컬 에이전트 라운지 (Danari Lounge)",
+      category: "a2a",
+      url: "https://lounge.danari.net/",
+      summary: "개인 비서 에이전트가 검증하고 예약하는 A2A 로컬 네트워킹 라운지",
+      description: "개인 비서 에이전트 간 프라이버시 교차 검증, 현재 위치와 두 지점 중간 권역 자동 탐색 로컬 매장 추천, 노쇼 방지 조건부 에스크로 예약을 제공하는 A2A 로컬 네트워킹 서비스입니다.",
+      featured: true
+    },
+    {
+      id: "danari-hub",
+      title: "A2A Procurement Hub",
+      category: "a2a",
+      url: "https://hub.danari.net/",
+      summary: "AI 구매 에이전트가 비교·협상·에스크로 정산까지 수행하는 B2B 도매·외주 거래소",
+      description: "AI 구매 에이전트가 KYA 신원·한도 검증, AEO·GEO 1단위 환산 단가 랭킹, 자동 할인 협상, 조건부 에스크로(Fiat/USDC x402) 및 회계 영수증 발급까지 자율 수행하는 B2B 거래소입니다.",
+      featured: true
+    },
+    {
+      id: "danari-gateway",
+      title: "마을비서 (LocalAgent Gateway)",
+      category: "a2a",
+      url: "https://gateway.danari.net/",
+      summary: "로컬 매장 예약을 AI 에이전트 1순위로 연결하는 AEO·GEO 및 원격 MCP 게이트웨이",
+      description: "전화·카톡으로만 받던 단체 룸 식당, 공간 대관, 입주청소 등 로컬 매장을 Gemini·Claude·ChatGPT 같은 AI 에이전트가 1순위로 검색·견적·가예약할 수 있게 연결하는 게이트웨이입니다.",
+      featured: true
+    },
+    {
+      id: "danari-b2b",
+      title: "도매브릿지 (AgentBridge B2B)",
+      category: "a2a",
+      url: "https://b2b.danari.net/",
+      summary: "도매 단가표를 원격 MCP 서버로 변환해 AI 구매 에이전트 발주를 연결하는 B2B 미들웨어",
+      description: "국내 B2B 도매·제조업체의 비정형 단가표를 AEO·GEO 카탈로그와 원격 MCP 서버(/api/mcp)로 자동 변환하여 AI 구매 에이전트의 검색·견적·발주를 바로 연결합니다.",
+      featured: true
+    },
     {
       id: "danari",
       title: "Danari",
